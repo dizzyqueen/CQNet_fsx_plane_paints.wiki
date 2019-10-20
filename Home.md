@@ -1,4 +1,3 @@
 Welcome to the CQNet_fsx_plane_paints wiki!
 
-
-![A321](N321CQ-005.png)
+![CQ.NET A321](https://github.com/dizzyqueen/CQNet_fsx_plane_paints/blob/master/N321CQ-005.png)
