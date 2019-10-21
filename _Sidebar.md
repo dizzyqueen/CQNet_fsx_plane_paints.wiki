@@ -5,3 +5,5 @@
 ### POSKY B747-400 LCF
 ### Aerosoft A321neo CFM
 ### Default FSX B737-800
+
+https://github.com/dizzyqueen/CQNet_fsx_plane_paints/wiki/CQ.Net-Repaint-Wiki---SGA-MD-90
