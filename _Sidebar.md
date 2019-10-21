@@ -1,4 +1,5 @@
 ## Menu
+## <a href=”https://github.com/dizzyqueen/CQNet_fsx_plane_paints/wiki/ComputerQueen.Net-FSX-Aircraft-Repaint-Wiki---Home">Home</a>
 ### <a href="https://github.com/dizzyqueen/CQNet_fsx_plane_paints/wiki/CQ.Net-Repaint-Wiki---General-Tips">General Tips</a>
 ## -- Planes --
 ### <a href="https://github.com/dizzyqueen/CQNet_fsx_plane_paints/wiki/CQ.Net-Repaint-Wiki---SGA-MD-90">SGA MD-90</a>
